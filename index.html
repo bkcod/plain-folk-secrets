@@ -1,0 +1,1360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plain Folk Secrets — The Forgotten Blueprint | Field Edition 2026</title>
+<meta name="description" content="22 buried garden formulas. Copper, zinc, DE, and the pest systems that plain folk farmers used for 200 years — before chemicals took over. PDF download. $17.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --cream: #f0ebe0;
+    --cream-dark: #e4ddd0;
+    --ink: #1a1510;
+    --ink-light: #3a3028;
+    --red: #8b1a1a;
+    --gold: #b88e1a;
+    --gold-light: #dfd000;
+    --border: #c8bfad;
+    --white: #faf8f4;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'EB Garamond', Georgia, serif;
+    font-size: 21px;
+    line-height: 1.8;
+    overflow-x: hidden;
+  }
+
+  /* ANNOUNCEMENT BAR */
+  .bar {
+    background: var(--ink);
+    color: var(--gold-light);
+    text-align: center;
+    padding: 10px 20px;
+    font-family: 'EB Garamond', monospace;
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  #countdown { display: inline; font-weight: 700; }
+
+  /* HERO */
+  .hero {
+    background: #1c1812;
+    padding: 80px 20px 60px;
+    text-align: center;
+    border-bottom: 1px solid #3a3020;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+  }
+
+  .wordmark {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: var(--gold-light);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: block;
+    opacity: 0.85;
+  }
+
+  .hero-volumes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+  }
+
+  .vol-card {
+    border: 1px solid rgba(255,255,255,0.15);
+    padding: 28px 32px;
+    background: rgba(255,255,255,0.06);
+    text-align: left;
+    max-width: 240px;
+  }
+  .vol-label {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 8px;
+  }
+  .vol-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #ffffff;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .vol-sub { font-size: 13px; color: var(--red); font-style: italic; }
+  .vol-pages {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    color: rgba(255,255,255,0.4);
+    margin-top: 16px;
+    display: block;
+  }
+  .plus-sign {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    color: var(--border);
+    padding: 0 16px;
+    align-self: center;
+  }
+
+  /* ─── BOOK MOCKUP ─────────────────────────────────── */
+  .book-showcase {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin: 52px auto 48px;
+    flex-wrap: wrap;
+  }
+
+  .book-wrap {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+  }
+
+  .book {
+    width: 160px;
+    height: 220px;
+    position: relative;
+    border-radius: 3px;
+    box-shadow:
+      4px 6px 20px rgba(0,0,0,0.6),
+      inset -3px 0 8px rgba(0,0,0,0.25);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 16px 18px;
+    background: #7a1f1f;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    overflow: hidden;
+  }
+
+  .book:hover {
+    transform: translateY(-5px);
+    box-shadow: 4px 12px 28px rgba(0,0,0,0.7), inset -3px 0 8px rgba(0,0,0,0.25);
+  }
+
+  /* Left spine shadow strip */
+  .book::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 8px; height: 100%;
+    background: linear-gradient(to right, rgba(0,0,0,0.35), transparent);
+    border-radius: 3px 0 0 3px;
+  }
+
+  /* Subtle inner border */
+  .book::after {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 1px;
+    pointer-events: none;
+  }
+
+  .book-series {
+    font-family: 'Courier Prime', monospace;
+    font-size: 8px;
+    letter-spacing: 0.22em;
+    color: rgba(255,255,255,0.65);
+    text-transform: uppercase;
+    text-align: center;
+    display: block;
+  }
+
+  .book-title-main {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1.15;
+    text-align: center;
+    display: block;
+    text-transform: uppercase;
+    letter-spacing: 0.01em;
+  }
+
+  .book-subtitle {
+    font-family: 'Courier Prime', monospace;
+    font-size: 8px;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.5);
+    text-align: center;
+    display: block;
+  }
+
+  .book-dots {
+    display: flex;
+    gap: 6px;
+    justify-content: center;
+  }
+
+  .book-dots span {
+    width: 4px; height: 4px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.35);
+    display: block;
+  }
+
+  .book-pages-count {
+    font-family: 'Courier Prime', monospace;
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: rgba(255,255,255,0.45);
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  /* Vol II — dark green */
+  .book-vol2 { background: #2a4a35; }
+
+  .book-caption {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: rgba(255,255,255,0.35);
+    text-align: center;
+    text-transform: uppercase;
+  }
+
+  .book-caption strong {
+    display: block;
+    font-size: 14px;
+    color: rgba(255,255,255,0.75);
+    margin-bottom: 3px;
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+
+  .book-plus {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: rgba(255,255,255,0.25);
+    align-self: center;
+  }
+
+  /* ─────────────────────────────────────────────────── */
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 5vw, 58px);
+    font-weight: 900;
+    line-height: 1.15;
+    color: #ffffff;
+    max-width: 800px;
+    margin: 0 auto 20px;
+  }
+  .hero h1 em { font-style: italic; color: var(--gold-light); }
+
+  .hero-sub {
+    font-size: 23px;
+    color: rgba(255,255,255,0.7);
+    max-width: 600px;
+    margin: 0 auto 32px;
+    font-style: italic;
+  }
+
+  .price-line {
+    font-family: 'Courier Prime', monospace;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+    color: rgba(255,255,255,0.6);
+    margin-bottom: 12px;
+  }
+  .price-line s { opacity: 0.5; }
+
+  .btn-primary {
+    display: inline-block;
+    background: var(--ink);
+    color: var(--gold-light);
+    padding: 16px 40px;
+    font-family: 'EB Garamond', monospace;
+    font-size: 16px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    transition: background 0.2s, color 0.2s;
+    margin-bottom: 8px;
+  }
+  .btn-primary:hover { background: var(--gold-light); color: var(--ink); }
+
+  .btn-gold {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--ink);
+    padding: 18px 48px;
+    font-family: 'EB Garamond', monospace;
+    font-size: 22px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.2s;
+    margin-bottom: 8px;
+  }
+  .btn-gold:hover { background: var(--white); }
+
+  .btn-outline {
+    display: inline-block;
+    background: transparent;
+    color: var(--ink);
+    padding: 16px 40px;
+    font-family: 'Courier Prime', monospace;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-decoration: none;
+    border: 1px solid var(--ink);
+    transition: background 0.2s, color 0.2s;
+    margin-bottom: 8px;
+  }
+  .btn-outline:hover { background: var(--ink); color: var(--cream); }
+
+  .hero-meta {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    letter-spacing: 0.12em;
+    color: rgba(255,255,255,0.5);
+    margin-top: 12px;
+    opacity: 0.7;
+  }
+
+  .anchor-link {
+    font-size: 14px;
+    color: rgba(255,255,255,0.5);
+    text-decoration: underline;
+    cursor: pointer;
+    margin-top: 8px;
+    display: inline-block;
+    font-style: italic;
+  }
+
+  /* SECTIONS */
+  section { padding: 80px 20px; }
+  .container { max-width: 1100px; margin: 0 auto; }
+  .container-narrow { max-width: 780px; margin: 0 auto; }
+
+  .section-label {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    display: block;
+    margin-bottom: 16px;
+    opacity: 0.7;
+  }
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 4vw, 48px);
+    font-weight: 900;
+    line-height: 1.15;
+    color: var(--ink);
+    margin-bottom: 24px;
+  }
+  .section-title em { font-style: italic; color: var(--red); }
+
+  .section-body {
+    font-size: 21px;
+    color: var(--ink-light);
+    max-width: 680px;
+    margin-bottom: 48px;
+  }
+
+  /* PROBLEM SECTION */
+  .problem { background: var(--cream); }
+
+  .cost-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border: 1px solid var(--border);
+    margin-top: 40px;
+  }
+  .cost-cell {
+    padding: 28px;
+    border-right: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .cost-cell:nth-child(3n) { border-right: none; }
+  .cost-cell:nth-child(4), .cost-cell:nth-child(5), .cost-cell:nth-child(6) { border-bottom: none; }
+  .cost-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    font-weight: 900;
+    color: var(--red);
+    display: block;
+    line-height: 1;
+    margin-bottom: 4px;
+  }
+  .cost-label {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    display: block;
+    margin-bottom: 14px;
+  }
+  .cost-desc { font-size: 18px; color: var(--ink-light); line-height: 1.7; }
+
+  /* TIMELINE */
+  .suppression { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .timeline { margin-top: 40px; }
+  .timeline-item {
+    display: grid;
+    grid-template-columns: 100px 1px 1fr;
+    gap: 0 28px;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
+  }
+  .timeline-item:first-child { border-top: 1px solid var(--border); }
+  .timeline-year {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--red);
+    padding-top: 2px;
+  }
+  .timeline-divider { background: var(--border); width: 1px; align-self: stretch; }
+  .timeline-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .timeline-content p { font-size: 18px; color: var(--ink-light); line-height: 1.75; }
+
+  /* VOLUMES SECTION */
+  .volumes { background: var(--cream-dark); }
+  .vol-intro { font-size: 21px; color: var(--ink-light); margin-bottom: 48px; max-width: 680px; font-style: italic; }
+
+  .vol-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 32px;
+  }
+  .vol-box {
+    background: var(--white);
+    border: 1px solid var(--border);
+    padding: 36px;
+  }
+  .vol-tag {
+    display: inline-block;
+    background: var(--red);
+    color: var(--white);
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    padding: 4px 10px;
+    margin-bottom: 16px;
+  }
+  .vol-box h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 900;
+    color: var(--ink);
+    margin-bottom: 16px;
+    border-bottom: 2px solid var(--red);
+    padding-bottom: 16px;
+  }
+  .vol-box p { font-style: italic; color: var(--ink-light); margin-bottom: 20px; font-size: 19px; }
+
+  .feature-list { list-style: none; margin-bottom: 28px; }
+  .feature-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 18px;
+    color: var(--ink-light);
+    display: flex;
+    align-items: start;
+    gap: 12px;
+    line-height: 1.6;
+  }
+  .feature-list li::before { content: '—'; color: var(--red); flex-shrink: 0; font-weight: 700; }
+
+  .price-block { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 16px; }
+  .price-tag {
+    font-family: 'Playfair Display', serif;
+    font-size: 48px;
+    font-weight: 900;
+    color: var(--ink);
+    line-height: 1;
+  }
+  .price-original {
+    font-family: 'Courier Prime', monospace;
+    font-size: 18px;
+    text-decoration: line-through;
+    color: var(--border);
+  }
+  .price-label-sm {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--ink-light);
+    margin-bottom: 4px;
+    display: block;
+    text-transform: uppercase;
+  }
+  .vol-meta {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--ink-light);
+    text-align: center;
+    margin-top: 8px;
+    opacity: 0.7;
+  }
+
+  /* BUNDLE BAR */
+  .bundle-bar {
+    background: var(--ink);
+    color: var(--white);
+    padding: 32px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 8px;
+  }
+  .bundle-bar-left .save-tag {
+    font-family: 'Courier Prime', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--gold-light);
+    display: block;
+    margin-bottom: 6px;
+  }
+  .bundle-bar-left h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+  }
+  .bundle-bar-left p { font-size: 17px; color: rgba(255,255,255,0.6); font-style: italic; }
+
+  /* INSIDE CONTENT */
+  .inside { background: var(--white); border-top: 1px solid var(--border); }
+  .inside-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 40px; }
+  .inside-vol h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--ink);
+    margin-bottom: 28px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid var(--ink);
+  }
+  .inside-part { margin-bottom: 24px; }
+  .inside-part h4 {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--red);
+    margin-bottom: 10px;
+  }
+  .inside-part ul { list-style: none; }
+  .inside-part ul li {
+    font-size: 17px;
+    color: var(--ink-light);
+    padding: 6px 0;
+    border-bottom: 1px solid var(--cream-dark);
+    padding-left: 16px;
+    position: relative;
+    line-height: 1.6;
+  }
+  .inside-part ul li::before { content: '·'; position: absolute; left: 0; color: var(--red); }
+
+  /* TESTIMONIALS */
+  .testimonials { background: var(--cream); }
+  .testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 40px; }
+  .testi-card { background: var(--white); border-left: 3px solid var(--gold); padding: 28px; }
+  .stars { color: var(--gold); font-size: 14px; margin-bottom: 6px; }
+  .verified {
+    font-family: 'Courier Prime', monospace;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    color: var(--red);
+    margin-bottom: 16px;
+    display: block;
+  }
+  .testi-card blockquote {
+    font-size: 18px;
+    color: var(--ink-light);
+    font-style: italic;
+    line-height: 1.8;
+    margin-bottom: 16px;
+  }
+  .testi-name { font-family: 'Playfair Display', serif; font-size: 18px; font-weight: 700; color: var(--ink); }
+  .testi-location { font-family: 'Courier Prime', monospace; font-size: 11px; color: var(--ink-light); opacity: 0.6; }
+
+  /* GUARANTEE */
+  .guarantee { background: var(--white); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+  .guarantee-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+    border: 1px solid var(--border);
+    padding: 40px;
+    background: var(--cream);
+    flex-wrap: wrap;
+  }
+  .guarantee-badge {
+    width: 90px; height: 90px;
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Playfair Display', serif;
+  }
+  .guarantee-badge span:first-child { font-size: 28px; font-weight: 900; line-height: 1; }
+  .guarantee-badge span:last-child { font-size: 9px; letter-spacing: 0.1em; text-align: center; }
+  .guarantee-box h3 { font-family: 'Playfair Display', serif; font-size: 22px; font-weight: 700; color: var(--ink); margin-bottom: 10px; }
+  .guarantee-box p { font-size: 18px; color: var(--ink-light); line-height: 1.8; }
+
+  /* FAQ */
+  .faq { background: var(--cream); }
+  .faq-list { max-width: 780px; margin-top: 40px; }
+  .faq-item { border-bottom: 1px solid var(--border); }
+  .faq-question {
+    width: 100%;
+    background: none;
+    border: none;
+    padding: 22px 0;
+    text-align: left;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink);
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+  }
+  .faq-icon { color: var(--red); font-size: 22px; font-weight: 400; flex-shrink: 0; transition: transform 0.25s; font-family: 'Courier Prime', monospace; }
+  .faq-item.open .faq-icon { transform: rotate(45deg); }
+  .faq-answer {
+    font-size: 18px;
+    color: var(--ink-light);
+    line-height: 1.85;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease, padding 0.25s;
+  }
+  .faq-item.open .faq-answer { max-height: 300px; padding-bottom: 20px; }
+
+  /* CLOSING CTA */
+  .closing { background: var(--ink); color: var(--white); text-align: center; padding: 100px 20px; }
+  .closing .section-label { color: var(--gold-light); opacity: 1; }
+  .closing h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 54px);
+    font-weight: 900;
+    line-height: 1.2;
+    color: var(--white);
+    max-width: 800px;
+    margin: 0 auto 24px;
+  }
+  .closing h2 em { font-style: italic; color: var(--gold-light); }
+  .closing p { font-size: 21px; color: rgba(255,255,255,0.7); max-width: 620px; margin: 0 auto 40px; font-style: italic; }
+  .closing-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
+  .closing .btn-outline { color: var(--white); border-color: rgba(255,255,255,0.4); }
+  .closing .btn-outline:hover { background: rgba(255,255,255,0.1); }
+
+  /* FOOTER */
+  footer { background: var(--cream); border-top: 1px solid var(--border); padding: 40px 20px; }
+  .footer-inner {
+    max-width: 1100px; margin: 0 auto;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 16px; margin-bottom: 32px;
+  }
+  .footer-brand { font-family: 'Courier Prime', monospace; font-size: 13px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ink); font-weight: 700; }
+  .footer-links { display: flex; gap: 24px; flex-wrap: wrap; }
+  .footer-links a { font-family: 'Courier Prime', monospace; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ink-light); text-decoration: none; opacity: 0.7; transition: opacity 0.2s; }
+  .footer-links a:hover { opacity: 1; }
+  .footer-disclaimer { max-width: 1100px; margin: 0 auto; font-size: 12px; color: var(--ink-light); opacity: 0.5; line-height: 1.7; border-top: 1px solid var(--border); padding-top: 24px; }
+
+  /* BIG PRICE SECTION */
+  .price-hero {
+    background: #1c1812;
+    padding: 80px 20px;
+    text-align: center;
+    border-bottom: 1px solid #3a3020;
+    position: relative;
+  }
+  .price-hero::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 200px;
+    background: radial-gradient(ellipse at 50% 100%, rgba(184,146,42,0.12) 0%, transparent 70%);
+    pointer-events: none;
+  }
+  .price-was { font-family: 'Courier Prime', monospace; font-size: 16px; color: rgba(255,255,255,0.4); letter-spacing: 0.15em; margin-bottom: 16px; }
+  .price-was s { color: var(--gold); }
+  .big-price {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(100px, 20vw, 180px);
+    font-weight: 900;
+    color: #f0ebe0;
+    line-height: 0.9;
+    margin-bottom: 24px;
+    display: block;
+    position: relative;
+    z-index: 1;
+  }
+  .big-price .dollar { font-size: 0.45em; vertical-align: super; color: rgba(240,235,224,0.5); }
+  .save-badge {
+    display: inline-block;
+    background: var(--red);
+    color: #ffffff;
+    font-family: 'Courier Prime', monospace;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    padding: 12px 32px;
+    margin-bottom: 40px;
+  }
+  .timer-box {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    display: inline-block;
+    padding: 28px 48px;
+    margin-bottom: 40px;
+    min-width: 420px;
+  }
+  .timer-label { font-family: 'Courier Prime', monospace; font-size: 11px; letter-spacing: 0.3em; color: var(--gold-light); display: block; margin-bottom: 16px; }
+  .timer-digits { display: flex; justify-content: center; align-items: flex-end; gap: 8px; }
+  .timer-unit { text-align: center; }
+  .timer-num { font-family: 'Playfair Display', serif; font-size: 52px; font-weight: 900; color: #ffffff; line-height: 1; display: block; min-width: 64px; }
+  .timer-unit-label { font-family: 'Courier Prime', monospace; font-size: 10px; letter-spacing: 0.2em; color: rgba(255,255,255,0.4); display: block; margin-top: 6px; }
+  .timer-sep { font-family: 'Playfair Display', serif; font-size: 36px; color: rgba(255,255,255,0.25); padding-bottom: 20px; line-height: 1; }
+  .price-hero .btn-gold { font-size: 26px; padding: 22px 60px; display: inline-block; margin-bottom: 20px; }
+  .price-hero .hero-meta { display: block; margin-bottom: 28px; }
+  .price-hero .anchor-link {
+    display: block;
+    font-family: 'Courier Prime', monospace;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.35);
+    text-decoration: none;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 24px;
+    max-width: 300px;
+    margin: 0 auto;
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .cost-grid { grid-template-columns: 1fr; }
+    .cost-cell { border-right: none !important; }
+    .vol-grid { grid-template-columns: 1fr; }
+    .inside-grid { grid-template-columns: 1fr; gap: 40px; }
+    .testi-grid { grid-template-columns: 1fr; }
+    .bundle-bar { flex-direction: column; text-align: center; }
+    .timeline-item { grid-template-columns: 70px 1px 1fr; gap: 0 16px; }
+    .hero-volumes { flex-direction: column; align-items: center; }
+    .plus-sign { transform: rotate(90deg); }
+    .footer-inner { flex-direction: column; }
+    .book-showcase { gap: 20px; }
+    .book { width: 130px; height: 180px; padding: 16px 12px 14px; }
+    .book-title-main { font-size: 18px; }
+  }
+  @media (max-width: 480px) {
+    section { padding: 60px 16px; }
+    .vol-box { padding: 24px; }
+    .guarantee-box { flex-direction: column; }
+    .timer-box { min-width: unset; padding: 20px 24px; }
+    .timer-num { font-size: 38px; min-width: 48px; }
+    .big-price { font-size: clamp(80px, 25vw, 140px); }
+    .book-showcase { gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ANNOUNCEMENT BAR -->
+<div class="bar">
+  ● BUNDLE OFFER ENDS IN <span id="countdown">--:--:--:--</span> ●
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <span class="wordmark">Plain Folk Secrets · Field Edition 2026</span>
+
+  <!-- BOOK MOCKUP VISUAL -->
+  <div class="book-showcase">
+
+    <!-- Vol I Book — deep red -->
+    <div class="book-wrap">
+      <div class="book">
+        <span class="book-series">Volume I · 2026</span>
+        <span class="book-title-main">The<br>Forgotten<br>Blueprint</span>
+        <span class="book-subtitle">22 Buried Formulas</span>
+        <div class="book-dots"><span></span><span></span><span></span></div>
+        <span class="book-pages-count">135 Pages</span>
+      </div>
+      <div class="book-caption">
+        <strong>Vol. I — $17</strong>
+        135 pages · PDF
+      </div>
+    </div>
+
+    <span class="book-plus">+</span>
+
+    <!-- Vol II Book — dark green -->
+    <div class="book-wrap">
+      <div class="book book-vol2">
+        <span class="book-series">Volume II · 2026 · New</span>
+        <span class="book-title-main">The<br>Home<br>Blueprint</span>
+        <span class="book-subtitle">20 Forbidden Systems</span>
+        <div class="book-dots"><span></span><span></span><span></span></div>
+        <span class="book-pages-count">100 Pages</span>
+      </div>
+      <div class="book-caption">
+        <strong>Vol. II — $27</strong>
+        100 pages · PDF
+      </div>
+    </div>
+
+  </div>
+  <!-- END BOOK MOCKUP -->
+
+  <h1>Two Field Manuals. <em>One Bundle.</em> $12 Below the Split Price.</h1>
+  <p class="hero-sub">235+ pages. 42 documented plain folk systems. Instant PDF download.</p>
+</section>
+
+<!-- BIG PRICE SECTION -->
+<section class="price-hero">
+  <div class="price-was">$17 + $27 = <s>$44</s></div>
+  <span class="big-price"><span class="dollar">$</span>32</span>
+  <div class="save-badge">YOU SAVE $12 &nbsp;·&nbsp; 27% OFF</div>
+  <br>
+  <div class="timer-box">
+    <span class="timer-label">OFFER ENDS IN</span>
+    <div class="timer-digits">
+      <div class="timer-unit">
+        <span class="timer-num" id="t-days">00</span>
+        <span class="timer-unit-label">DAYS</span>
+      </div>
+      <span class="timer-sep">:</span>
+      <div class="timer-unit">
+        <span class="timer-num" id="t-hours">00</span>
+        <span class="timer-unit-label">HOURS</span>
+      </div>
+      <span class="timer-sep">:</span>
+      <div class="timer-unit">
+        <span class="timer-num" id="t-min">00</span>
+        <span class="timer-unit-label">MIN</span>
+      </div>
+      <span class="timer-sep">:</span>
+      <div class="timer-unit">
+        <span class="timer-num" id="t-sec">00</span>
+        <span class="timer-unit-label">SEC</span>
+      </div>
+    </div>
+  </div>
+  <br>
+  <a href="https://pay.hotmart.com/S105896455F" class="btn-gold">Get Both Volumes — $32 →</a>
+  <br>
+  <span class="hero-meta">235+ pages · 2 PDFs · Instant download · 30-day guarantee</span>
+  <br>
+  <a class="anchor-link" href="#individual">OR BUY THEM INDIVIDUALLY ↓</a>
+</section>
+
+<!-- PROBLEM -->
+<section class="problem">
+  <div class="container">
+    <span class="section-label">The Problem</span>
+    <h2 class="section-title">Every Household Is Enrolled in <em>The Replacement Economy</em> — Without Knowing It</h2>
+    <p class="section-body">Six recurring costs. Six industries built on disposable solutions. Six formulas — available for under $10 each — that the industries quietly buried because <em>lasting solutions don't sell twice.</em></p>
+    <div class="cost-grid">
+      <div class="cost-cell">
+        <span class="cost-amount">$1,860</span>
+        <span class="cost-label">Pest Control / Year</span>
+        <p class="cost-desc">Quarterly spray contracts that treat the symptom. A $4 bag of food-grade DE applied correctly handles 30+ pest types — with zero chemical resistance.</p>
+      </div>
+      <div class="cost-cell">
+        <span class="cost-amount">$420</span>
+        <span class="cost-label">Mold Remediation</span>
+        <p class="cost-desc">Bleach feeds the roots. Borax kills them. The same $2 box on grocery shelves does what $400 contractors charge for.</p>
+      </div>
+      <div class="cost-cell">
+        <span class="cost-amount">$650</span>
+        <span class="cost-label">AC / Cooling Bills</span>
+        <p class="cost-desc">A 1938 USDA bulletin documented a $7 attic technique that cuts second-floor heat by 25°F. Then it stopped being reprinted.</p>
+      </div>
+      <div class="cost-cell">
+        <span class="cost-amount">$310</span>
+        <span class="cost-label">Cleaning Products / Year</span>
+        <p class="cost-desc">A family of four spends $310 a year on hand soap, dish soap, laundry soap. One Saturday morning takes that number to $12.</p>
+      </div>
+      <div class="cost-cell">
+        <span class="cost-amount">$520</span>
+        <span class="cost-label">Food Waste / Year</span>
+        <p class="cost-desc">The Egyptians refrigerated food in 2500 BC using physics. MIT validated it in 2012. Your grocery store doesn't sell that solution.</p>
+      </div>
+      <div class="cost-cell">
+        <span class="cost-amount">$900</span>
+        <span class="cost-label">Wood Replacement / Decade</span>
+        <p class="cost-desc">An 1887 recipe protects wood for 35–40 years per coat. Commercial paint: 8–12 years. Costs $0.10 per square foot.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPRESSION TIMELINE -->
+<section class="suppression">
+  <div class="container">
+    <span class="section-label">Documented Primary Sources</span>
+    <h2 class="section-title">Six Suppression Events. <em>Six Real Documents.</em></h2>
+    <p class="section-body">Every formula across both volumes is paired with the original regulatory filing, trade association memo, or industry decision that pushed it out of mainstream practice. Obtained via FOIA, library archives, and ledger searches.</p>
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-year">1935</div>
+        <div class="timeline-divider"></div>
+        <div class="timeline-content">
+          <h3>National Paint, Varnish &amp; Lacquer Association</h3>
+          <p>Classified lime-based whitewash formulas as "temporary" and "non-protective." No performance data cited. The classification was repeated in 11 state extension bulletins by 1945. The formula had been protecting barns for over a century.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1958</div>
+        <div class="timeline-divider"></div>
+        <div class="timeline-content">
+          <h3>American Wood Preservers Association</h3>
+          <p>Filed state-by-state to reclassify a 200-year-old wood preservative as "restricted use." The replacement products were later removed from residential use due to toxicity. The original was non-toxic.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1972</div>
+        <div class="timeline-divider"></div>
+        <div class="timeline-content">
+          <h3>National Pest Management Association</h3>
+          <p>Recommended language reducing diatomaceous earth's prominence in EPA public health guidance. We obtained the original filing through FOIA. The argument was about market structure — not effectiveness.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1978</div>
+        <div class="timeline-divider"></div>
+        <div class="timeline-content">
+          <h3>EPA Fuel Economy Certification Program</h3>
+          <p>Established a $40,000–$80,000 testing requirement for any aftermarket fuel additive making mileage claims. The naphthalene tablets the DOE itself had just validated cost $1 each. The math was obvious.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1979</div>
+        <div class="timeline-divider"></div>
+        <div class="timeline-content">
+          <h3>EPA Pesticide Registration</h3>
+          <p>Adopted language making it harder for state extension services to recommend non-chemical alternatives. The chemical pesticide industry's submitted comments are public record.</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-year">1938</div>
+        <div class="timeline-divider"></div>
+        <div class="timeline-content">
+          <h3>USDA Agricultural Bulletin No. 1757</h3>
+          <p>Documented a 24°F cooling reduction in test buildings using a reflective attic technique costing $7 in materials. After 1960, the bulletin stopped being reprinted. Tracked down the original on HathiTrust.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOLUMES -->
+<section class="volumes" id="individual">
+  <div class="container">
+    <span class="section-label">If You Prefer One at a Time</span>
+    <h2 class="section-title">The Two Volumes, <em>Available Separately</em></h2>
+    <p class="vol-intro">Most readers eventually get both — which is why the bundle saves $12. But if you want to start with just one, both volumes work standalone.</p>
+
+    <div class="vol-grid">
+      <!-- VOL I -->
+      <div class="vol-box">
+        <span class="vol-tag">VOL. I — FIELD EDITION 2026</span>
+        <h3>The Forgotten Blueprint</h3>
+        <p>Three years of documented plain folk formulas. Twenty-two complete systems for pest control, wood preservation, mold elimination, food storage without power, and utility reduction.</p>
+        <ul class="feature-list">
+          <li>Diatomaceous Earth — the $4 powder that ends pest contracts</li>
+          <li>The 1887 Whitewash Formula — 35–40 year wood protection</li>
+          <li>Phosphoric Acid Rust Killer — military-grade, 10x cheaper</li>
+          <li>Copper Grounding — mold by physics, not bleach</li>
+          <li>The Two-Metals Galvanic Barrier — copper + zinc</li>
+          <li>The $7 Roof Radiant Barrier — 25°F cooler upstairs</li>
+          <li>The Zeer Pot — MIT-validated Egyptian refrigeration</li>
+          <li>The Copper Solar Coil — free hot water</li>
+          <li>+ 14 more systems with the 90-Day Roadmap</li>
+        </ul>
+        <span class="price-label-sm">One-Time</span>
+        <div class="price-block">
+          <div>
+            <span class="price-original">$97</span>
+            <span class="price-tag">$17</span>
+          </div>
+        </div>
+        <a href="https://pay.hotmart.com/I105874224I" class="btn-primary" style="width:100%;text-align:center;display:block;">Get The Forgotten Blueprint — $17</a>
+        <p class="vol-meta">135 pages · instant PDF · lifetime access</p>
+      </div>
+
+      <!-- VOL II -->
+      <div class="vol-box">
+        <span class="vol-tag">VOL. II — FIELD EDITION 2026 · NEW</span>
+        <h3>The Home Blueprint</h3>
+        <p>Twenty forgotten household systems. Where The Vault covers the garden and outside, this companion volume covers kitchen, pantry, bathroom, and home chemistry.</p>
+        <ul class="feature-list">
+          <li>The $12-a-year soap recipe — replaces every bottle under your sink</li>
+          <li>12 verified uses of 3% hydrogen peroxide with exact dilutions</li>
+          <li>The $3 cast iron method that beats every non-stick coating</li>
+          <li>The $1 two-ingredient termite treatment</li>
+          <li>The wire trellis — triple tomato and bean yields</li>
+          <li>Garden, food preservation, and knife sharpening protocols</li>
+          <li>Shopping list with brand names and 2026 prices</li>
+          <li>+ 12 more systems with practical modifications</li>
+        </ul>
+        <span class="price-label-sm">One-Time</span>
+        <div class="price-block">
+          <div><span class="price-tag">$27</span></div>
+        </div>
+        <a href="https://pay.hotmart.com/X105896169O" class="btn-primary" style="width:100%;text-align:center;display:block;">Get The Home Blueprint — $27</a>
+        <p class="vol-meta">100 pages · instant PDF · lifetime access</p>
+      </div>
+    </div>
+
+    <!-- BUNDLE BAR -->
+    <div class="bundle-bar">
+      <div class="bundle-bar-left">
+        <span class="save-tag">★ OR SAVE $10</span>
+        <h3>Take both volumes together for $32</h3>
+        <p>$17 + $27 = $44 individually. Bundle drops it to $32.</p>
+      </div>
+      <a href="https://pay.hotmart.com/S105896455F" class="btn-gold">Get The Bundle — $32 →</a>
+    </div>
+  </div>
+</section>
+
+<!-- INSIDE CONTENT -->
+<section class="inside">
+  <div class="container">
+    <span class="section-label">A Closer Look</span>
+    <h2 class="section-title">What's Actually <em>Inside</em> Each Volume</h2>
+    <div class="inside-grid">
+      <div class="inside-vol">
+        <h3><span style="background:var(--red);color:var(--white);font-size:12px;padding:3px 8px;font-family:'Courier Prime',monospace;letter-spacing:0.15em;margin-right:10px;">VOL. I</span> The Forgotten Blueprint</h3>
+        <div class="inside-part">
+          <h4>Part I · Pest Killers</h4>
+          <ul>
+            <li>Diatomaceous Earth — the $4 powder that ends pest contracts</li>
+            <li>Borax — 30 pests, complete bait protocols</li>
+            <li>Two-Metals Galvanic Barrier — copper + zinc</li>
+            <li>Baking Soda Protocols</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part II · Materials That Outlive You</h4>
+          <ul>
+            <li>The 1887 Whitewash Formula — 35–40 year protection</li>
+            <li>The 1823 Pine Tar-Linseed Treatment</li>
+            <li>Phosphoric Acid Rust Killer</li>
+            <li>The Two-Dollar Rust-Proof Coat</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part III · Mold, Moisture &amp; Roof</h4>
+          <ul>
+            <li>Copper Grounding — mold by physics, not bleach</li>
+            <li>Calcium Chloride — passive dehumidification</li>
+            <li>Borax Against Black Mold</li>
+            <li>The $7 Roof Radiant Barrier</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part IV · Food Without Power</h4>
+          <ul>
+            <li>The Zeer Pot — MIT-validated Egyptian refrigeration</li>
+            <li>The Buried Chest Freezer</li>
+            <li>The Root Cellar Conversion</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part V · Utility Attack</h4>
+          <ul>
+            <li>Naphthalene Fuel Catalyst</li>
+            <li>Power Factor Correction</li>
+            <li>The Copper Solar Coil — free hot water</li>
+            <li>The Earth Battery</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part VI · Implementation</h4>
+          <ul>
+            <li>The 90-Day Master Roadmap</li>
+            <li>Climate Adaptations</li>
+            <li>Practical Modifications for Every Technique</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="inside-vol">
+        <h3><span style="background:var(--red);color:var(--white);font-size:12px;padding:3px 8px;font-family:'Courier Prime',monospace;letter-spacing:0.15em;margin-right:10px;">VOL. II</span> The Home Blueprint</h3>
+        <div class="inside-part">
+          <h4>Part I · The Sink &amp; The Soap</h4>
+          <ul>
+            <li>The $12-a-year soap recipe — hand, dish, body, laundry</li>
+            <li>Saponification math — substitute oils by what's local</li>
+            <li>The vinegar protocols — replacing 6 cleaning products</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part II · Hydrogen Peroxide Chart</h4>
+          <ul>
+            <li>12 verified household uses with exact dilutions</li>
+            <li>Safety notes per application</li>
+            <li>Storage and shelf-life troubleshooting</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part III · Kitchen Implements</h4>
+          <ul>
+            <li>The $3 cast iron restoration method</li>
+            <li>Knife sharpening — the old ledger technique</li>
+            <li>Wooden utensil care for 30+ year life</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part IV · Pests &amp; Termites</h4>
+          <ul>
+            <li>The $1 two-ingredient termite treatment</li>
+            <li>Pantry pest protocols — moths, weevils, ants</li>
+            <li>Mouse and rat repellent that doesn't poison</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part V · Garden &amp; Yield</h4>
+          <ul>
+            <li>The wire trellis — triple tomato and bean yields</li>
+            <li>Companion planting for the household garden</li>
+            <li>The fermentation crock build — under $30</li>
+          </ul>
+        </div>
+        <div class="inside-part">
+          <h4>Part VI · Implementation</h4>
+          <ul>
+            <li>The 2026 shopping list with brand names</li>
+            <li>30-day calendar of incremental swaps</li>
+            <li>Practical modifications for every technique</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <span class="section-label">From Readers</span>
+    <h2 class="section-title">What People Are <em>Saying</em></h2>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <span class="verified">✓ Verified Reader</span>
+        <blockquote>"Cancelled my pest contract after eight years. The DE protocol alone paid for the book ten times over in the first month."</blockquote>
+        <div class="testi-name">Margaret R.</div>
+        <div class="testi-location">Knoxville, TN</div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <span class="verified">✓ Verified Reader</span>
+        <blockquote>"The books have the things the videos couldn't fit — exact ratios, brand names, the why behind every step. This is the version you actually use."</blockquote>
+        <div class="testi-name">Daniel K.</div>
+        <div class="testi-location">Spokane, WA</div>
+      </div>
+      <div class="testi-card">
+        <div class="stars">★★★★★</div>
+        <span class="verified">✓ Verified Reader</span>
+        <blockquote>"The whitewash formula is real. Six months and four storms later, the wood looks better than the day I treated it. My neighbor's painted fence is already peeling."</blockquote>
+        <div class="testi-name">Robert W.</div>
+        <div class="testi-location">Northern Ohio</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GUARANTEE -->
+<section class="guarantee">
+  <div class="container-narrow">
+    <div class="guarantee-box">
+      <div class="guarantee-badge">
+        <span>30</span>
+        <span>Day Guarantee</span>
+      </div>
+      <div>
+        <h3>If a single technique doesn't work as described, you get a full refund.</h3>
+        <p>No questions, no forms, no email back-and-forth. Hotmart processes all refunds directly within 30 days, for either volume or the bundle. Try the system. Test it. If it doesn't deliver, get your money back. The risk is entirely on us.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="container">
+    <span class="section-label">Common Questions</span>
+    <h2 class="section-title">Before You <em>Order</em></h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question">How do I receive the books? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">Instant. After payment, Hotmart sends you an email with the PDF download links, plus access to a private members area where you can re-download anytime. Works on phones, tablets, computers, and Kindle.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Is this just the channel content repackaged? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">No. The videos give you the headlines and the visual proof. The books give you what the videos couldn't fit: exact ratios, specific brand names, application temperatures, troubleshooting, and regional adaptations. The full reference — not the highlight reel.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Do I need both volumes or is one enough? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">Either one stands on its own. The Forgotten Blueprint is the right starting point if your biggest costs are pest control, wood or paint replacement, mold, or utilities. The Home Blueprint is the better entry if you're focused on cleaning products, soap, kitchen costs, and household chemistry. Most readers eventually get both — which is why the bundle exists.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Will these techniques work where I live? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">Most do. Both books include a climate adaptation chapter that maps every technique to five zones and tells you which to prioritize, which to modify, and the rare ones to skip in your region. Honest assessments — no oversell.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">I'm not handy. Can I really do this? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">Yes. Most techniques require nothing more than mixing and applying. Both books contain practical modifications for every single technique. Many readers using these systems are over 70.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">What if I don't like it? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">Hotmart 30-day money-back guarantee — no questions, no forms. Applies to either book or the bundle. Click the refund button in your purchase confirmation email and you're done. The risk is entirely on us.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question">Are the materials hard to find? <span class="faq-icon">+</span></button>
+        <div class="faq-answer">No. Approximately 80% of the materials are available at any hardware store or grocery store. The remaining 20% are documented in an appendix with exact stores and online sources. We did the sourcing work for you.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING CTA -->
+<section class="closing">
+  <span class="section-label">The Bottom Line</span>
+  <h2>The knowledge in these pages survived 200 years inside <em>a community that had no interest in patents.</em></h2>
+  <p>It does not belong to us. It belongs to everyone who uses it. For $17, $27, or $32 you get the field edition. For free, you get nothing — because nobody else is going to publish what's in here.</p>
+  <div class="closing-btns">
+    <a href="https://pay.hotmart.com/I105874224I" class="btn-outline">The Vault — $17</a>
+    <a href="https://pay.hotmart.com/S105896455F" class="btn-gold">★ Get Both — $32 ★</a>
+    <a href="https://pay.hotmart.com/X105896169O" class="btn-outline">The Blueprint — $27</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <span class="footer-brand">Plain Folk Secrets</span>
+    <div class="footer-links">
+      <a href="https://youtube.com/@plainfolksecrets?si=ZGQ-7qjjLF3_j82y">YouTube</a>
+      <a href="mailto:info@plainfolksecrets.com">Contact</a>
+      <a href="#">Terms</a>
+      <a href="#">Privacy</a>
+    </div>
+  </div>
+  <p class="footer-disclaimer">The Forgotten Blueprint and The Home Blueprint are provided for informational and educational purposes. Results vary based on application accuracy, climate, and home conditions. Specific savings figures are estimates based on average household spending — your results will depend on your current costs and which techniques you implement. The books are not a substitute for professional advice in cases involving structural, electrical, or health concerns. © 2026 Plain Folk Secrets · Field Edition 2026 · All rights reserved.</p>
+</footer>
+
+<script>
+  // COUNTDOWN TIMER — 48 hours, resets on revisit
+  function startTimer() {
+    var key = 'pfTimerEnd';
+    var now = Date.now();
+    var stored = localStorage.getItem(key);
+    var end;
+    if (!stored || parseInt(stored) < now) {
+      end = now + 48 * 60 * 60 * 1000;
+      localStorage.setItem(key, end);
+    } else {
+      end = parseInt(stored);
+    }
+    function pad(n) { return String(n).padStart(2,'0'); }
+    function tick() {
+      var remaining = end - Date.now();
+      if (remaining <= 0) remaining = 0;
+      var d = Math.floor(remaining / 86400000);
+      var h = Math.floor((remaining % 86400000) / 3600000);
+      var m = Math.floor((remaining % 3600000) / 60000);
+      var s = Math.floor((remaining % 60000) / 1000);
+      var bar = document.getElementById('countdown');
+      if (bar) bar.textContent = pad(d) + 'd : ' + pad(h) + 'h : ' + pad(m) + 'm : ' + pad(s) + 's';
+      var td = document.getElementById('t-days');
+      var th = document.getElementById('t-hours');
+      var tm = document.getElementById('t-min');
+      var ts = document.getElementById('t-sec');
+      if (td) td.textContent = pad(d);
+      if (th) th.textContent = pad(h);
+      if (tm) tm.textContent = pad(m);
+      if (ts) ts.textContent = pad(s);
+    }
+    tick();
+    setInterval(tick, 1000);
+  }
+  startTimer();
+
+  // FAQ ACCORDION
+  document.querySelectorAll('.faq-question').forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      var item = this.parentElement;
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i) { i.classList.remove('open'); });
+      if (!isOpen) item.classList.add('open');
+    });
+  });
+</script>
+</body>
+</html>
